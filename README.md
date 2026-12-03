@@ -17,7 +17,7 @@
 
 Estudiante de **8.º ciclo de Ingeniería de Software** en la **UPC**. He construido aplicaciones **web y móviles** de punta a punta: frontend en **Angular** y **Flutter**, backend en **Java / Spring Boot** y **Python / FastAPI**, conectados por **APIs REST** a bases de datos **MySQL**.
 
-<img align="right" width="280px" src="https://media.tenor.com/uE7oJ57r9sgAAAAC/rick-sanchez-rick-and-morty.gif"/>
+<img align="right" width="280px" src="./assets/rick.gif"/>
 
 | Campo | Detalle |
 | :--- | :--- |
