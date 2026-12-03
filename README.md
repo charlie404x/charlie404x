@@ -1,23 +1,32 @@
 <h1 align="center">Hola 👋, soy Jean Pool Huaman De La Cruz</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=600&height=70&lines=Estudiante+de+Ingeniería+de+Software;Frontend+Developer+en+formación;Amante+del+código+limpio;Siempre+aprendiendo+nuevas+tecnologías"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&width=650&height=70&lines=Estudiante+de+Ingeniería+de+Software+(UPC);Full+Stack:+Angular+%2B+Spring+Boot;Mobile:+Flutter+%2B+FastAPI;Data+%26+IA+generativa+%F0%9F%A4%96;Buscando+prácticas+preprofesionales"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/📍_Lima,_Perú-0D1117?style=flat-square"/>
+  <img src="https://img.shields.io/badge/🎓_UPC_·_8.º_ciclo-0D1117?style=flat-square"/>
+  <img src="https://img.shields.io/badge/🟢_Disponible_para_prácticas_preprofesionales-00D4FF?style=flat-square&labelColor=0D1117"/>
+  <a href="https://charlie404x.github.io/portafolio-jean-pool-huaman/"><img src="https://img.shields.io/badge/🌐_Mi_portafolio-0D1117?style=flat-square"/></a>
 </p>
 
 ---
 
 ## 🚀 Sobre mí
 
-<img align="right" width="280px" src="https://media1.tenor.com/m/uE7oJ57r9sgAAAAd/rick-sanchez-rick-and-morty.gif"/>
+Estudiante de **8.º ciclo de Ingeniería de Software** en la **UPC**. He construido aplicaciones **web y móviles** de punta a punta: frontend en **Angular** y **Flutter**, backend en **Java / Spring Boot** y **Python / FastAPI**, conectados por **APIs REST** a bases de datos **MySQL**.
+
+<img align="right" width="280px" src="https://media.tenor.com/uE7oJ57r9sgAAAAC/rick-sanchez-rick-and-morty.gif"/>
 
 | Campo | Detalle |
 | :--- | :--- |
-| 🎓 **Estudio** | Ingeniería de Software en la UPC |
-| 💻 **Enfoque** | Desarrollo Frontend |
-| 🌐 **Me mueve** | Crear interfaces modernas y funcionales |
-| 📚 **Ahora mismo** | Aprendiendo JavaScript moderno |
-| 🧠 **Filosofía** | Código limpio y buenas prácticas |
-| 🤝 **Busco** | Colaborar en proyectos reales |
+| 🎓 **Estudio** | Ingeniería de Software · UPC (egreso 2027-II) |
+| 💻 **Enfoque** | Desarrollo Full Stack y móvil |
+| 📊 **También** | Data & BI (SQL, Power BI) y automatización |
+| 🤖 **Ahora mismo** | IA generativa y agentes de IA |
+| 🧠 **Filosofía** | Código limpio, patrones de diseño y buenas prácticas |
+| 🤝 **Busco** | Prácticas preprofesionales en desarrollo, data o automatización |
 
 ---
 
@@ -25,27 +34,53 @@
 
 ### 👨‍💻 Lenguajes
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,python,mysql" />
+  <img src="https://skillicons.dev/icons?i=java,python,dart,js,ts,html,css,mysql" />
 </p>
 
-### ⚙️ Herramientas & Frameworks (en aprendizaje)
+### 🧩 Frameworks: frontend, móvil y backend
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,react,nodejs,figma" />
+  <img src="https://skillicons.dev/icons?i=angular,vue,flutter,spring,fastapi" />
 </p>
 
-<!-- ---
+### ⚙️ Herramientas
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,androidstudio,postman,figma" />
+</p>
+
+### 📊 Data, automatización e IA
+<p align="left">
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_Apps-742774?style=for-the-badge&logo=powerapps&logoColor=white"/>
+  <img src="https://img.shields.io/badge/IBM_watsonx-052FAD?style=for-the-badge&logo=ibm&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
+</p>
+
+**Fundamentos:** POO · Arquitectura cliente-servidor · Diagramas C4 · Patrones de diseño · UML · Scrum · Git Flow · UX/UI
+
+---
 
 ## 📌 Proyectos destacados
 
-| Proyecto | Descripción | Tecnologías |
-| :--- | :--- | :--- |
-| [**Próximamente...**](https://github.com/charlie404x) | Proyecto que estoy desarrollando | HTML, CSS, JS |
-| [**Próximamente...**](https://github.com/charlie404x) | Proyecto que estoy desarrollando | React |
-| [**Próximamente...**](https://github.com/charlie404x) | Proyecto que estoy desarrollando | Java, MySQL |
+| Proyecto | Qué es | Mi aporte | Tecnologías |
+| :--- | :--- | :--- | :--- |
+| 🐾 **PetCare** | Plataforma web para gestionar clínicas veterinarias | Módulos de mascotas, historiales médicos y reserva de citas, con un backend REST sobre MySQL | Angular · Spring Boot · MySQL |
+| 🧠 **NeuroZen** | App móvil de citas de atención psicológica | Autenticación, búsqueda de profesionales disponibles y reserva de citas | Flutter · Spring Boot · MySQL |
+| 🌱 **AgroSMART** | App móvil de agricultura inteligente | Backend en FastAPI que entrega recomendaciones de cultivos por API REST | Flutter · FastAPI · Python |
 
-> ℹ️ *Visita mis [repositorios](https://github.com/charlie404x?tab=repositories) para ver en lo que trabajo*
+> ℹ️ *Mira mis proyectos en mi [portafolio](https://charlie404x.github.io/portafolio-jean-pool-huaman/) o revisa el código en mis [repositorios](https://github.com/charlie404x?tab=repositories).*
 
---- -->
+---
+
+## 🏅 Certificaciones
+
+- 🤖 **Generative AI Fundamentals**, especialización de 5 cursos (**IBM**): prompt engineering, modelos fundacionales y uso responsable de la IA
+- 🧩 **Curso de IA: de 0 a Agentes** (BIG school)
+- 🖥️ **Soporte TI, redes y sistemas operativos** (**Google**)
+- 👥 **Leading People and Teams**, especialización (**University of Michigan**)
+
+---
 
 ## 📊 GitHub Analytics
 
@@ -67,18 +102,18 @@
 ## 🐍 Snake de contribuciones
 
 <p align="center">
-  <img src="https://github.com/charlie404x/charlie404x/blob/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/charlie404x/charlie404x/output/github-contribution-grid-snake.svg"/>
 </p>
 
 ---
 
-## 📈 Objetivos 2026
+## 📈 Objetivos 2026–2027
 
-✔️ Dominar **JavaScript moderno (ES6+)**  
-✔️ Aprender **React y desarrollo frontend profesional**  
-✔️ Crear proyectos reales para portafolio  
-✔️ Mejorar en estructuras de datos y lógica  
-✔️ Contribuir a proyectos open source  
+✔️ Conseguir mis **prácticas preprofesionales** en desarrollo, data o automatización  
+✔️ Profundizar en **arquitectura de software** y microservicios con **Spring Boot**  
+✔️ Construir soluciones con **agentes de IA** y APIs con **FastAPI**  
+✔️ Subir de nivel en **SQL, Power BI y DAX**  
+✔️ Contribuir a proyectos **open source**  
 
 ---
 
@@ -94,13 +129,16 @@
 
 <p align="center">
   <a href="mailto:jean.huaman@upc.edu.pe">
-    <img src="https://img.shields.io/badge/Email-Contactame-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Email-Contáctame-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://pe.linkedin.com/in/jean-pool-huaman-de-la-cruz-9bb928407">
     <img src="https://img.shields.io/badge/LinkedIn-Perfil-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/charlie404x">
     <img src="https://img.shields.io/badge/GitHub-Visitar-000?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://charlie404x.github.io/portafolio-jean-pool-huaman/">
+    <img src="https://img.shields.io/badge/Portafolio-Ver_sitio-00D4FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
 </p>
 
@@ -110,7 +148,7 @@
   <img src="https://komarev.com/ghpvc/?username=charlie404x&label=Visitas%20al%20perfil&color=00D4FF&style=flat-square"/>
 </p>
 
-<!-- 
+<!--
   Este README se actualiza periódicamente.
   Si leíste hasta aquí, ¡gracias por tu interés!
 -->
